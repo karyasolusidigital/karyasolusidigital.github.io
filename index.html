@@ -14,17 +14,20 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
 .w{max-width:1180px;margin:0 auto;padding-left:20px;padding-right:20px}
-header{position:sticky;top:0;z-index:9;background:#e6eefb;border-bottom:1px solid #c3d3ee}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
-[id]{scroll-margin-top:66px}
+header{position:sticky;top:0;z-index:9;background:#fff;transition:box-shadow .2s}
+header.turun{box-shadow:0 2px 14px rgba(16,27,45,.1)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+[id]{scroll-margin-top:70px}
 .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;line-height:1.2;color:var(--pt)}.logo img{width:49px;height:34px}
 header nav{display:flex;align-items:center;gap:28px}
 @media(max-width:560px){header .lebar{display:none}}
-header a{color:var(--ink);text-underline-offset:4px;padding:10px 0;white-space:nowrap}
+header a{color:var(--ink);text-decoration:none;font-weight:700;font-size:16px;padding:10px 0;white-space:nowrap}
+header a:hover{color:var(--pt)}header a.hub:hover{color:#fff;filter:brightness(1.2)}
 header a.hub{background:var(--pt);color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:12px}
 @media(max-width:560px){.logo{font-size:16px;gap:9px}.logo img{width:41px;height:28px}header a.hub{font-size:15px;padding:9px 14px}}
-h1{font-size:clamp(34px,5.4vw,60px);line-height:1.07;letter-spacing:-.03em;font-weight:800;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
-.lead{color:var(--mute);font-size:19px;max-width:50ch;margin:0 0 40px}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.07;letter-spacing:-.03em;font-weight:800;margin:0 0 16px;max-width:17ch;text-wrap:balance}
+.lead{color:#d3e0f7;font-size:19px;max-width:50ch;margin:0}
+.atas{background:var(--pt);color:#fff;padding:52px 0 132px}.atas+.w{margin-top:-88px}
 .app{border-radius:28px;padding:28px 22px 0;margin-bottom:20px;overflow:hidden;display:grid;gap:32px;background:var(--s)}
 .toko{--s:#d5f3e4;--c:#065f46}.resto{--s:#fbe6cf;--c:#97500f}.laundry{--s:#dfe7ff;--c:#2449c8}
 .app h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-.025em;margin:0;color:var(--c)}
@@ -70,9 +73,11 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
   <nav><a class="lebar" href="#pasang">Cara pasang</a><a class="hub" href="#hubungi">Hubungi kami</a></nav>
 </div></header>
 <main>
-<div class="w">
+<div class="atas"><div class="w">
   <h1>Aplikasi kasir untuk toko, resto, dan laundry.</h1>
   <p class="lead">Untuk HP dan tablet Android, tetap jalan tanpa internet. Unduh dan coba gratis 7 hari.</p>
+</div></div>
+<div class="w">
 
   <article class="app toko">
     <div class="teks"><h2>KasirKu</h2><p>Untuk toko, warung, dan grosir.</p>
@@ -133,4 +138,5 @@ fetch('https://api.github.com/repos/wellidozen85-tech/laundryku-releases/release
   const a=(r.assets||[]).find(x=>x.name.endsWith('.apk')); if(a) document.getElementById('unduh-laundry').href=a.browser_download_url;
 }).catch(()=>{});
 </script>
+<script>const h=document.querySelector("header"),g=()=>h.classList.toggle("turun",scrollY>8);addEventListener("scroll",g,{passive:true});g()</script>
 </body></html>
