@@ -55,14 +55,18 @@ summary:before{content:"";position:absolute;left:3px;top:25px;width:7px;height:7
 .beli img{width:100%;max-width:230px;height:380px;object-fit:cover;object-position:top;border-radius:24px 24px 0 0;display:block;order:2;justify-self:center}
 .beli h2{margin:0 0 14px;font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
 .beli p{margin:0 0 24px;max-width:48ch}.beli .btn{background:#fff;color:var(--pt)}.beli .nama{margin:24px 0 0}.nama b{display:block;font-size:19px}
-footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;display:grid;gap:12px}footer b{color:var(--ink);font-size:16px}
-.kredit{border:0!important;font-size:13px;padding-bottom:32px}.kredit summary{font-weight:500;color:var(--mute);padding:10px 0 10px 24px}.kredit summary:before{top:16px;border-color:var(--mute)}.kredit a{color:inherit}
+footer{background:#061f4c;color:#b4c4e0;font-size:15px}footer a{color:#b4c4e0;text-decoration:none}footer a:hover{color:#fff}footer a:focus-visible,footer summary:focus-visible,.beli a:focus-visible{outline-color:#fff}
+.kol{display:grid;grid-template-columns:1fr 1fr;gap:32px 24px;padding-top:48px;padding-bottom:40px}.kol>:first-child,.kol>:last-child{grid-column:1/-1}
+footer .logo{color:#fff}footer .logo img{filter:brightness(0) invert(1)}.kol p{margin:14px 0 0;max-width:34ch}
+footer h3{margin:0 0 6px;color:#fff;font-size:15px;font-weight:700}.kol nav a{display:block;padding:8px 0}
+.bawah{background:#04173a;font-size:14px}.bawah .w{padding-top:14px;padding-bottom:18px}
+details.kredit{border:0;margin-top:2px}.kredit summary{font-weight:500;padding:10px 0 10px 20px}.kredit summary:before{top:17px;left:1px;border-color:#b4c4e0}.kredit p{margin:0 0 8px;color:#b4c4e0;max-width:90ch;font-size:13px}.kredit a{text-decoration:underline}
 @media(min-width:860px){
  .app{grid-template-columns:minmax(0,38fr) minmax(0,62fr);padding:44px 0 0 44px;gap:44px}
  .app .teks{padding-bottom:44px}.alat{margin-right:-40px}.app .btn{width:auto}
  ol{grid-template-columns:repeat(4,1fr)}
  .beli .w{grid-template-columns:290px 1fr;gap:64px;align-items:center}.beli img{order:0;max-width:none;height:485px;align-self:end}.beli .isi{padding-bottom:44px}
- footer{display:flex;justify-content:space-between}footer div+div{text-align:right}
+ .kol{grid-template-columns:2fr 1fr 1fr 1.2fr;padding-top:56px;padding-bottom:48px}.kol>:first-child,.kol>:last-child{grid-column:auto}.bawah .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:24px}.kredit[open]{width:100%}
 }
 @media(max-width:480px){.logo{font-size:16px}.logo img{width:41px;height:28px}.tab{border-width:5px 5px 0!important}.hp{border-width:4px 4px 0!important}}
 @media(max-width:560px){.alat{width:165%;padding-top:14px}.lead{font-size:18px}}
@@ -83,7 +87,7 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
 </div></div>
 <div class="w">
 
-  <article class="app toko">
+  <article class="app toko" id="kasirku">
     <div class="teks"><h2>KasirKu</h2><p>Untuk toko, warung, dan grosir.</p>
       <ul><li>Cari barang atau pindai barcode dengan kamera</li><li>Harga eceran dan grosir, satuan pcs sampai dus</li><li>Kartu stok, stok opname, dan stok menipis</li><li>Piutang, hutang, dan laporan laba</li></ul>
       <a class="btn" href="https://github.com/wellidozen85-tech/kasirku-rilis/releases/latest/download/KasirKu.apk">Unduh KasirKu</a>
@@ -91,7 +95,7 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
     <div class="alat"><img class="tab" src="gambar/toko-tablet.webp" width="1200" height="659" alt="KasirKu di tablet: omzet, laba, dan piutang hari ini"><img class="hp" src="gambar/toko-hp.webp" width="420" height="831" alt="KasirKu di HP: layar kasir dengan foto barang dan keranjang"></div>
   </article>
 
-  <article class="app resto">
+  <article class="app resto" id="kasirku-resto">
     <div class="teks"><h2>KasirKu Resto</h2><p>Untuk kafe, rumah makan, dan truk makanan.</p>
       <ul><li>Denah meja dengan lama duduk dan total pesanan</li><li>Layar dapur untuk pesanan yang masuk</li><li>Tamu memesan sendiri lewat QR di meja</li><li>Resep dan stok bahan baku</li></ul>
       <a class="btn" href="https://github.com/wellidozen85-tech/kasirku-resto-rilis/releases/latest/download/KasirKu.apk">Unduh KasirKu Resto</a>
@@ -99,7 +103,7 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
     <div class="alat"><img class="tab" src="gambar/resto-tablet.webp" width="1200" height="659" alt="KasirKu Resto di tablet: penjualan, meja terisi, dan menu terlaris"><img class="hp" src="gambar/resto-hp.webp" width="420" height="831" alt="KasirKu Resto di HP: daftar menu dengan foto"></div>
   </article>
 
-  <article class="app laundry">
+  <article class="app laundry" id="laundryku">
     <div class="teks"><h2>LaundryKu</h2><p>Untuk laundry kiloan dan satuan.</p>
       <ul><li>Status cucian dari diterima sampai siap diambil</li><li>Layanan express dan <span style="white-space:nowrap">antar-jemput</span></li><li>Nota lewat WhatsApp atau printer struk</li><li>Diskon member dan laporan laba</li></ul>
       <a class="btn" id="unduh-laundry" href="https://github.com/wellidozen85-tech/laundryku-releases/releases/download/v1.1.1/LaundryKu-v1.1.1.apk">Unduh LaundryKu</a>
@@ -117,7 +121,7 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
     <li><b>Mulai mencoba</b><span>Buka aplikasinya, lalu ketuk “Coba gratis 7 hari”.</span></li>
   </ol>
 </section>
-<section class="w">
+<section class="w" id="tanya">
   <h2>Pertanyaan umum</h2>
   <details><summary>Apa yang terjadi setelah 7 hari?</summary><p>Aplikasi terkunci sampai diaktifkan. Data yang sudah Anda masukkan tetap tersimpan dan bisa dibuka lagi setelah aktivasi.</p></details>
   <details><summary>Apakah perlu internet?</summary><p>Tidak untuk mencatat penjualan. Data tersimpan di perangkat Anda. Internet dipakai untuk mengunduh, memperbarui aplikasi, dan mengirim nota lewat WhatsApp.</p></details>
@@ -134,8 +138,18 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
   </div>
 </div></div>
 </main>
-<footer class="w"><div><b>PT Karya Solusi Digital</b><br>Your Digital Solutions Partner</div><div>Solusi Digital untuk Masa Depan yang Lebih Baik<br>© 2026</div></footer>
-<details class="w kredit"><summary>Kredit foto</summary><p>Foto contoh di tangkapan layar, dipotong, dari Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ayam_Panggang.jpg">amrufm from Shah Alam, Malaysia</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Ayam_goreng_in_Jakarta.JPG">Midori</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg">Vee Satayamas</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Notebooks.jpg">L.Marie</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg">James St. John</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Kecap.jpg">Meutia Chaerani</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Crew_neck_T-shirt.jpg">GlennD09</a> (CC BY 2.0). Foto lain bebas hak cipta.</p></details>
+<footer>
+<div class="w kol">
+  <div><div class="logo"><img src="gambar/logo-pt.png" width="155" height="107" alt="">PT Karya Solusi Digital</div>
+    <p>Your Digital Solutions Partner</p><p style="margin-top:4px">Solusi Digital untuk Masa Depan yang Lebih Baik</p></div>
+  <nav aria-label="Aplikasi"><h3>Aplikasi</h3><a href="#kasirku">KasirKu</a><a href="#kasirku-resto">KasirKu Resto</a><a href="#laundryku">LaundryKu</a></nav>
+  <nav aria-label="Bantuan"><h3>Bantuan</h3><a href="#pasang">Cara pasang</a><a href="#tanya">Pertanyaan umum</a></nav>
+  <nav aria-label="Kontak"><h3>Kontak</h3><a href="https://wa.me/6283199436682?text=Halo%20Alisa%2C%20saya%20ingin%20bertanya%20tentang%20aplikasi%20kasir.">WhatsApp 0831-9943-6682</a></nav>
+</div>
+<div class="bawah"><div class="w"><div>© 2026 PT Karya Solusi Digital</div>
+<details class="kredit"><summary>Kredit foto</summary><p>Foto contoh di tangkapan layar, dipotong, dari Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ayam_Panggang.jpg">amrufm from Shah Alam, Malaysia</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Ayam_goreng_in_Jakarta.JPG">Midori</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Cappuccino_in_original.jpg">Vee Satayamas</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Notebooks.jpg">L.Marie</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg">James St. John</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Kecap.jpg">Meutia Chaerani</a> (CC BY 2.5), <a href="https://commons.wikimedia.org/wiki/File:Crew_neck_T-shirt.jpg">GlennD09</a> (CC BY 2.0). Foto lain bebas hak cipta.</p></details>
+</div></div>
+</footer>
 <script>
 // Nama APK LaundryKu memuat versi: arahkan ke rilis terbaru; bila gagal, tautan di atas tetap berlaku.
 fetch('https://api.github.com/repos/wellidozen85-tech/laundryku-releases/releases/latest').then(r=>r.json()).then(r=>{
