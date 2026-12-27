@@ -14,11 +14,15 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
 .w{max-width:1180px;margin:0 auto;padding-left:20px;padding-right:20px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+header{position:sticky;top:0;z-index:9;background:#e6eefb;border-bottom:1px solid #c3d3ee}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+[id]{scroll-margin-top:66px}
 .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px;line-height:1.2;color:var(--pt)}.logo img{width:49px;height:34px}
-header nav{display:flex;gap:28px}
+header nav{display:flex;align-items:center;gap:28px}
 @media(max-width:560px){header .lebar{display:none}}
 header a{color:var(--ink);text-underline-offset:4px;padding:10px 0;white-space:nowrap}
+header a.hub{background:var(--pt);color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:12px}
+@media(max-width:560px){.logo{font-size:16px;gap:9px}.logo img{width:41px;height:28px}header a.hub{font-size:15px;padding:9px 14px}}
 h1{font-size:clamp(34px,5.4vw,60px);line-height:1.07;letter-spacing:-.03em;font-weight:800;margin:32px 0 16px;max-width:17ch;text-wrap:balance}
 .lead{color:var(--mute);font-size:19px;max-width:50ch;margin:0 0 40px}
 .app{border-radius:28px;padding:28px 22px 0;margin-bottom:20px;overflow:hidden;display:grid;gap:32px;background:var(--s)}
@@ -61,10 +65,10 @@ footer{padding-top:24px;padding-bottom:36px;color:var(--mute);font-size:14px;dis
 </style>
 </head>
 <body>
-<header class="w">
+<header><div class="w">
   <div class="logo"><img src="gambar/logo-pt.png" width="155" height="107" alt="">PT Karya Solusi Digital</div>
-  <nav><a class="lebar" href="#pasang">Cara pasang</a><a href="#hubungi">Hubungi kami</a></nav>
-</header>
+  <nav><a class="lebar" href="#pasang">Cara pasang</a><a class="hub" href="#hubungi">Hubungi kami</a></nav>
+</div></header>
 <main>
 <div class="w">
   <h1>Aplikasi kasir untuk toko, resto, dan laundry.</h1>
